@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": 1,
+  "source": "data/glossary.js",
+  "note": "热词列表由 76 条术语的英文全称、缩写与变体展开，用于 ASR hotwords / Whisper initial_prompt 注入。热词只影响识别偏置，不替代术语抽取、翻译与难度判断；当前原型尚未接入真实 ASR，模拟匹配复用同一套别名。",
+  "stats": {
+    "terms": 84,
+    "hotwords": 196,
+    "withAbbr": 16,
+    "multiWord": 118
+  },
+  "entries": [
+    {
+      "hotword": "artificial intelligence",
+      "normalized": "artificial intelligence",
+      "term_id": "artificial-intelligence",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "AI",
+      "normalized": "ai",
+      "term_id": "artificial-intelligence",
+      "kind": "abbr",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "artificially intelligent",
+      "normalized": "artificially intelligent",
+      "term_id": "artificial-intelligence",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "A.I.",
+      "normalized": "a.i.",
+      "term_id": "artificial-intelligence",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "generative AI",
+      "normalized": "generative ai",
+      "term_id": "generative-ai",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "GenAI",
+      "normalized": "genai",
+      "term_id": "generative-ai",
+      "kind": "abbr",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "generative artificial intelligence",
+      "normalized": "generative artificial intelligence",
+      "term_id": "generative-ai",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "large language model",
+      "normalized": "large language model",
+      "term_id": "large-language-model",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "LLM",
+      "normalized": "llm",
+      "term_id": "large-language-model",
+      "kind": "abbr",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "large language models",
+      "normalized": "large language models",
+      "term_id": "large-language-model",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "LLMs",
+      "normalized": "llms",
+      "term_id": "large-language-model",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "ChatGPT",
+      "normalized": "chatgpt",
+      "term_id": "chatgpt",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "GPT-4",
+      "normalized": "gpt 4",
+      "term_id": "gpt-4",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "GPT4",
+      "normalized": "gpt4",
+      "term_id": "gpt-4",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "chatbot",
+      "normalized": "chatbot",
+      "term_id": "chatbot",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "chatbots",
+      "normalized": "chatbots",
+      "term_id": "chatbot",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "bot",
+      "normalized": "bot",
+      "term_id": "chatbot",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "bots",
+      "normalized": "bots",
+      "term_id": "chatbot",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "machine learning",
+      "normalized": "machine learning",
+      "term_id": "machine-learning",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "ML",
+      "normalized": "ml",
+      "term_id": "machine-learning",
+      "kind": "abbr",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "prompt",
+      "normalized": "prompt",
+      "term_id": "prompt",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "prompts",
+      "normalized": "prompts",
+      "term_id": "prompt",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "prompting",
+      "normalized": "prompting",
+      "term_id": "prompt",
+      "kind": "variant",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "accuracy",
+      "normalized": "accuracy",
+      "term_id": "accuracy",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "OpenAI",
+      "normalized": "openai",
+      "term_id": "openai",
+      "kind": "en",
+      "domain": "生成式 AI",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "education",
+      "normalized": "education",
+      "term_id": "education",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "assignment",
+      "normalized": "assignment",
+      "term_id": "assignment",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "assignments",
+      "normalized": "assignments",
+      "term_id": "assignment",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "curriculum",
+      "normalized": "curriculum",
+      "term_id": "curriculum",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "curricula",
+      "normalized": "curricula",
+      "term_id": "curriculum",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "assessment",
+      "normalized": "assessment",
+      "term_id": "assessment",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "assessments",
+      "normalized": "assessments",
+      "term_id": "assessment",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "lesson plan",
+      "normalized": "lesson plan",
+      "term_id": "lesson-plan",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "lesson plans",
+      "normalized": "lesson plans",
+      "term_id": "lesson-plan",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "lesson planning",
+      "normalized": "lesson planning",
+      "term_id": "lesson-plan",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "guidance counselor",
+      "normalized": "guidance counselor",
+      "term_id": "guidance-counselor",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "guidance counselors",
+      "normalized": "guidance counselors",
+      "term_id": "guidance-counselor",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "guidance counsellor",
+      "normalized": "guidance counsellor",
+      "term_id": "guidance-counselor",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "guidance counsellors",
+      "normalized": "guidance counsellors",
+      "term_id": "guidance-counselor",
+      "kind": "variant",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "teacher training",
+      "normalized": "teacher training",
+      "term_id": "teacher-training",
+      "kind": "en",
+      "domain": "教育通用",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "personalized learning",
+      "normalized": "personalized learning",
+      "term_id": "personalized-learning",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "personalised learning",
+      "normalized": "personalised learning",
+      "term_id": "personalized-learning",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "personalized education",
+      "normalized": "personalized education",
+      "term_id": "personalized-learning",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "personalised education",
+      "normalized": "personalised education",
+      "term_id": "personalized-learning",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "Khan Academy",
+      "normalized": "khan academy",
+      "term_id": "khan-academy",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "Khanmigo",
+      "normalized": "khanmigo",
+      "term_id": "khanmigo",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "personal tutor",
+      "normalized": "personal tutor",
+      "term_id": "personal-tutor",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "personal tutors",
+      "normalized": "personal tutors",
+      "term_id": "personal-tutor",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "super tutor",
+      "normalized": "super tutor",
+      "term_id": "personal-tutor",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "world-class tutor",
+      "normalized": "world class tutor",
+      "term_id": "personal-tutor",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "tutor",
+      "normalized": "tutor",
+      "term_id": "tutor",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "tutors",
+      "normalized": "tutors",
+      "term_id": "tutor",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "tutoring",
+      "normalized": "tutoring",
+      "term_id": "tutoring",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "one-to-one tutoring",
+      "normalized": "one to one tutoring",
+      "term_id": "one-to-one-tutoring",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "1-to-1 tutoring",
+      "normalized": "1 to 1 tutoring",
+      "term_id": "one-to-one-tutoring",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "1-to-1 to tutoring",
+      "normalized": "1 to 1 to tutoring",
+      "term_id": "one-to-one-tutoring",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "one-to-one",
+      "normalized": "one to one",
+      "term_id": "one-to-one-tutoring",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "1-to-1",
+      "normalized": "1 to 1",
+      "term_id": "one-to-one-tutoring",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "teaching assistant",
+      "normalized": "teaching assistant",
+      "term_id": "teaching-assistant",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "TA",
+      "normalized": "ta",
+      "term_id": "teaching-assistant",
+      "kind": "abbr",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "teaching assistants",
+      "normalized": "teaching assistants",
+      "term_id": "teaching-assistant",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "computer programming",
+      "normalized": "computer programming",
+      "term_id": "computer-programming",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "programming",
+      "normalized": "programming",
+      "term_id": "computer-programming",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "coding",
+      "normalized": "coding",
+      "term_id": "coding",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "code",
+      "normalized": "code",
+      "term_id": "coding",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "variable",
+      "normalized": "variable",
+      "term_id": "variable",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "variables",
+      "normalized": "variables",
+      "term_id": "variable",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "draw function",
+      "normalized": "draw function",
+      "term_id": "draw-function",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "pixel",
+      "normalized": "pixel",
+      "term_id": "pixel",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "pixels",
+      "normalized": "pixels",
+      "term_id": "pixel",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "writing coach",
+      "normalized": "writing coach",
+      "term_id": "writing-coach",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "writing coaches",
+      "normalized": "writing coaches",
+      "term_id": "writing-coach",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "AI literacy",
+      "normalized": "ai literacy",
+      "term_id": "ai-literacy",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "artificial intelligence literacy",
+      "normalized": "artificial intelligence literacy",
+      "term_id": "ai-literacy",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "reading comprehension",
+      "normalized": "reading comprehension",
+      "term_id": "reading-comprehension",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "Socratic dialogue",
+      "normalized": "socratic dialogue",
+      "term_id": "socratic-dialogue",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "Socratic questioning",
+      "normalized": "socratic questioning",
+      "term_id": "socratic-dialogue",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "Socratically",
+      "normalized": "socratically",
+      "term_id": "socratic-dialogue",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "Socratic",
+      "normalized": "socratic",
+      "term_id": "socratic-dialogue",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "2 sigma problem",
+      "normalized": "2 sigma problem",
+      "term_id": "two-sigma-problem",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "two sigma problem",
+      "normalized": "two sigma problem",
+      "term_id": "two-sigma-problem",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "2 sigma",
+      "normalized": "2 sigma",
+      "term_id": "two-sigma-problem",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "two sigma",
+      "normalized": "two sigma",
+      "term_id": "two-sigma-problem",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "standard deviation",
+      "normalized": "standard deviation",
+      "term_id": "standard-deviation",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "standard deviations",
+      "normalized": "standard deviations",
+      "term_id": "standard-deviation",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "normal distribution",
+      "normalized": "normal distribution",
+      "term_id": "normal-distribution",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "bell curve",
+      "normalized": "bell curve",
+      "term_id": "bell-curve",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "bell curves",
+      "normalized": "bell curves",
+      "term_id": "bell-curve",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "group instruction",
+      "normalized": "group instruction",
+      "term_id": "group-instruction",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "reasoning",
+      "normalized": "reasoning",
+      "term_id": "reasoning",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "misconception",
+      "normalized": "misconception",
+      "term_id": "misconception",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "misconceptions",
+      "normalized": "misconceptions",
+      "term_id": "misconception",
+      "kind": "variant",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "distributive property",
+      "normalized": "distributive property",
+      "term_id": "distributive-property",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "critical thinking",
+      "normalized": "critical thinking",
+      "term_id": "critical-thinking",
+      "kind": "en",
+      "domain": "学习科学",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "safeguard",
+      "normalized": "safeguard",
+      "term_id": "safeguard",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "safeguards",
+      "normalized": "safeguards",
+      "term_id": "safeguard",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "guardrail",
+      "normalized": "guardrail",
+      "term_id": "guardrail",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "guardrails",
+      "normalized": "guardrails",
+      "term_id": "guardrail",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "cheating",
+      "normalized": "cheating",
+      "term_id": "cheating",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "cheat",
+      "normalized": "cheat",
+      "term_id": "cheating",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "cheats",
+      "normalized": "cheats",
+      "term_id": "cheating",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "academic integrity",
+      "normalized": "academic integrity",
+      "term_id": "academic-integrity",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "data privacy",
+      "normalized": "data privacy",
+      "term_id": "data-privacy",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "informed consent",
+      "normalized": "informed consent",
+      "term_id": "informed-consent",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymisation",
+      "normalized": "anonymisation",
+      "term_id": "anonymisation",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymization",
+      "normalized": "anonymization",
+      "term_id": "anonymisation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymised",
+      "normalized": "anonymised",
+      "term_id": "anonymisation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymized",
+      "normalized": "anonymized",
+      "term_id": "anonymisation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymise",
+      "normalized": "anonymise",
+      "term_id": "anonymisation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "anonymize",
+      "normalized": "anonymize",
+      "term_id": "anonymisation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "AI governance",
+      "normalized": "ai governance",
+      "term_id": "ai-governance",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "privacy impact assessment",
+      "normalized": "privacy impact assessment",
+      "term_id": "privacy-impact-assessment",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "PIA",
+      "normalized": "pia",
+      "term_id": "privacy-impact-assessment",
+      "kind": "abbr",
+      "domain": "治理与伦理",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "privacy impact assessments",
+      "normalized": "privacy impact assessments",
+      "term_id": "privacy-impact-assessment",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "data protection impact assessment",
+      "normalized": "data protection impact assessment",
+      "term_id": "privacy-impact-assessment",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "regulation",
+      "normalized": "regulation",
+      "term_id": "regulation",
+      "kind": "en",
+      "domain": "治理与伦理",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "regulations",
+      "normalized": "regulations",
+      "term_id": "regulation",
+      "kind": "variant",
+      "domain": "治理与伦理",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "Legislative Council",
+      "normalized": "legislative council",
+      "term_id": "legco",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "LegCo",
+      "normalized": "legco",
+      "term_id": "legco",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "Education Bureau",
+      "normalized": "education bureau",
+      "term_id": "education-bureau",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "EDB",
+      "normalized": "edb",
+      "term_id": "education-bureau",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "Panel on Education",
+      "normalized": "panel on education",
+      "term_id": "panel-on-education",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "school sponsoring body",
+      "normalized": "school sponsoring body",
+      "term_id": "school-sponsoring-body",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "school sponsoring bodies",
+      "normalized": "school sponsoring bodies",
+      "term_id": "school-sponsoring-body",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "sponsoring body",
+      "normalized": "sponsoring body",
+      "term_id": "school-sponsoring-body",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "sponsoring bodies",
+      "normalized": "sponsoring bodies",
+      "term_id": "school-sponsoring-body",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "Personal Data (Privacy) Ordinance",
+      "normalized": "personal data (privacy) ordinance",
+      "term_id": "pdpo",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "PDPO",
+      "normalized": "pdpo",
+      "term_id": "pdpo",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "Personal Data Privacy Ordinance",
+      "normalized": "personal data privacy ordinance",
+      "term_id": "pdpo",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": false
+    },
+    {
+      "hotword": "Cantonese",
+      "normalized": "cantonese",
+      "term_id": "cantonese",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "Putonghua",
+      "normalized": "putonghua",
+      "term_id": "putonghua",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "Mandarin",
+      "normalized": "mandarin",
+      "term_id": "putonghua",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "bilingual corpus",
+      "normalized": "bilingual corpus",
+      "term_id": "bilingual-corpus",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "bilingual corpora",
+      "normalized": "bilingual corpora",
+      "term_id": "bilingual-corpus",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "trilingual corpus",
+      "normalized": "trilingual corpus",
+      "term_id": "trilingual-corpus",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "trilingual speech corpus",
+      "normalized": "trilingual speech corpus",
+      "term_id": "trilingual-corpus",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "trilingual corpora",
+      "normalized": "trilingual corpora",
+      "term_id": "trilingual-corpus",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "trilingual speech corpora",
+      "normalized": "trilingual speech corpora",
+      "term_id": "trilingual-corpus",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "code-switching",
+      "normalized": "code switching",
+      "term_id": "code-switching",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "code-switch",
+      "normalized": "code switch",
+      "term_id": "code-switching",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "code-switches",
+      "normalized": "code switches",
+      "term_id": "code-switching",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "code-switched",
+      "normalized": "code switched",
+      "term_id": "code-switching",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "pilot scheme",
+      "normalized": "pilot scheme",
+      "term_id": "pilot-scheme",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "pilot schemes",
+      "normalized": "pilot schemes",
+      "term_id": "pilot-scheme",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "pilot program",
+      "normalized": "pilot program",
+      "term_id": "pilot-scheme",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "pilot programme",
+      "normalized": "pilot programme",
+      "term_id": "pilot-scheme",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "simultaneous interpreting",
+      "normalized": "simultaneous interpreting",
+      "term_id": "simultaneous-interpreting",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "simultaneous interpretation",
+      "normalized": "simultaneous interpretation",
+      "term_id": "simultaneous-interpreting",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "conference interpreting",
+      "normalized": "conference interpreting",
+      "term_id": "simultaneous-interpreting",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "AI+ Initiative",
+      "normalized": "ai+ initiative",
+      "term_id": "ai-plus-initiative",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "National AI+ Initiative",
+      "normalized": "national ai+ initiative",
+      "term_id": "ai-plus-initiative",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "AI+",
+      "normalized": "ai+",
+      "term_id": "ai-plus-initiative",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong Artificial Intelligence Research and Development Institute",
+      "normalized": "hong kong artificial intelligence research and development institute",
+      "term_id": "hong-kong-ai-rd-institute",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "AIRDI",
+      "normalized": "airdi",
+      "term_id": "hong-kong-ai-rd-institute",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong AI Research and Development Institute",
+      "normalized": "hong kong ai research and development institute",
+      "term_id": "hong-kong-ai-rd-institute",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "research and development",
+      "normalized": "research and development",
+      "term_id": "research-and-development",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "R&D",
+      "normalized": "r&d",
+      "term_id": "research-and-development",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "InnoHK",
+      "normalized": "innohk",
+      "term_id": "innohk",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "InnoHK initiative",
+      "normalized": "innohk initiative",
+      "term_id": "innohk",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong Generative AI Research and Development Center",
+      "normalized": "hong kong generative ai research and development center",
+      "term_id": "hk-generative-ai-rd-center",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "HKGAI",
+      "normalized": "hkgai",
+      "term_id": "hk-generative-ai-rd-center",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong Generative AI Research and Development Centre",
+      "normalized": "hong kong generative ai research and development centre",
+      "term_id": "hk-generative-ai-rd-center",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "HKChat",
+      "normalized": "hkchat",
+      "term_id": "hkchat",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "HK Chat",
+      "normalized": "hk chat",
+      "term_id": "hkchat",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "STEAM education",
+      "normalized": "steam education",
+      "term_id": "steam-education",
+      "kind": "en",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "STEAM",
+      "normalized": "steam",
+      "term_id": "steam-education",
+      "kind": "abbr",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "STEAM-related subjects",
+      "normalized": "steam related subjects",
+      "term_id": "steam-education",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "STEAM subjects",
+      "normalized": "steam subjects",
+      "term_id": "steam-education",
+      "kind": "variant",
+      "domain": "教育技术",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "publicly funded universities",
+      "normalized": "publicly funded universities",
+      "term_id": "publicly-funded-universities",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "publicly funded university",
+      "normalized": "publicly funded university",
+      "term_id": "publicly-funded-universities",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "UGC-funded universities",
+      "normalized": "ugc funded universities",
+      "term_id": "publicly-funded-universities",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 4,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies",
+      "normalized": "hong kong future talents scholarship scheme for advanced studies",
+      "term_id": "hk-future-talents-scholarship",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 5,
+      "attested": true
+    },
+    {
+      "hotword": "FTSS",
+      "normalized": "ftss",
+      "term_id": "hk-future-talents-scholarship",
+      "kind": "abbr",
+      "domain": "香港场景",
+      "difficulty": 5,
+      "attested": true
+    },
+    {
+      "hotword": "Future Talents Scholarship Scheme for Advanced Studies",
+      "normalized": "future talents scholarship scheme for advanced studies",
+      "term_id": "hk-future-talents-scholarship",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 5,
+      "attested": true
+    },
+    {
+      "hotword": "digital transformation",
+      "normalized": "digital transformation",
+      "term_id": "digital-transformation",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 2,
+      "attested": true
+    },
+    {
+      "hotword": "HKSAR Government",
+      "normalized": "hksar government",
+      "term_id": "hksar-government",
+      "kind": "en",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong Special Administrative Region Government",
+      "normalized": "hong kong special administrative region government",
+      "term_id": "hksar-government",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "Hong Kong SAR Government",
+      "normalized": "hong kong sar government",
+      "term_id": "hksar-government",
+      "kind": "variant",
+      "domain": "香港场景",
+      "difficulty": 3,
+      "attested": true
+    },
+    {
+      "hotword": "natural language processing",
+      "normalized": "natural language processing",
+      "term_id": "natural-language-processing",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "NLP",
+      "normalized": "nlp",
+      "term_id": "natural-language-processing",
+      "kind": "abbr",
+      "domain": "语言技术",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "neural network",
+      "normalized": "neural network",
+      "term_id": "neural-network",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "neural networks",
+      "normalized": "neural networks",
+      "term_id": "neural-network",
+      "kind": "variant",
+      "domain": "语言技术",
+      "difficulty": 3,
+      "attested": false
+    },
+    {
+      "hotword": "machine translation",
+      "normalized": "machine translation",
+      "term_id": "machine-translation",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "machine translations",
+      "normalized": "machine translations",
+      "term_id": "machine-translation",
+      "kind": "variant",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "speech recognition",
+      "normalized": "speech recognition",
+      "term_id": "speech-recognition",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "ASR",
+      "normalized": "asr",
+      "term_id": "speech-recognition",
+      "kind": "abbr",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "automatic speech recognition",
+      "normalized": "automatic speech recognition",
+      "term_id": "speech-recognition",
+      "kind": "variant",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "speech-to-text",
+      "normalized": "speech to text",
+      "term_id": "speech-recognition",
+      "kind": "variant",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "deep learning",
+      "normalized": "deep learning",
+      "term_id": "deep-learning",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "algorithm",
+      "normalized": "algorithm",
+      "term_id": "algorithm",
+      "kind": "en",
+      "domain": "语言技术",
+      "difficulty": 1,
+      "attested": false
+    },
+    {
+      "hotword": "algorithms",
+      "normalized": "algorithms",
+      "term_id": "algorithm",
+      "kind": "variant",
+      "domain": "语言技术",
+      "difficulty": 1,
+      "attested": false
+    },
+    {
+      "hotword": "healthcare",
+      "normalized": "healthcare",
+      "term_id": "healthcare",
+      "kind": "en",
+      "domain": "医疗健康",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "health care",
+      "normalized": "health care",
+      "term_id": "healthcare",
+      "kind": "variant",
+      "domain": "医疗健康",
+      "difficulty": 1,
+      "attested": true
+    },
+    {
+      "hotword": "diagnosis",
+      "normalized": "diagnosis",
+      "term_id": "diagnosis",
+      "kind": "en",
+      "domain": "医疗健康",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "diagnoses",
+      "normalized": "diagnoses",
+      "term_id": "diagnosis",
+      "kind": "variant",
+      "domain": "医疗健康",
+      "difficulty": 2,
+      "attested": false
+    },
+    {
+      "hotword": "medical diagnosis",
+      "normalized": "medical diagnosis",
+      "term_id": "diagnosis",
+      "kind": "variant",
+      "domain": "医疗健康",
+      "difficulty": 2,
+      "attested": false
+    }
+  ]
+}

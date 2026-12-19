@@ -1,0 +1,65 @@
+/* TermPilot 设计令牌：夜班同传箱（deep booth ink）+ 广播提示琥珀 / 玉色普通话 / 珊瑚粤语 */
+:root {
+  color-scheme: dark;
+
+  /* 底色与层次：偏青的墨蓝，像调暗了灯的同传工作台，而不是纯黑 */
+  --bg: #091417;
+  --bg-deep: #060f12;
+  --panel: #0f2126;
+  --panel-2: #132a30;
+  --panel-3: #1b363d;
+  --panel-4: #22434b;
+
+  /* 线条与文字 */
+  --line: rgba(226, 238, 230, 0.1);
+  --line-soft: rgba(226, 238, 230, 0.06);
+  --line-strong: rgba(226, 238, 230, 0.19);
+  --ink: #f3efe3;
+  --ink-2: #d2dbd5;
+  --ink-3: #a6bab4;
+  --ink-4: #829892;
+
+  /* 语义色：琥珀 = 当前/信号，玉 = 普通话，珊瑚 = 粤语/香港 */
+  --amber: #f3b65f;
+  --amber-bright: #ffc978;
+  --amber-ink: #1b1305;
+  --amber-soft: rgba(243, 182, 95, 0.13);
+  --amber-line: rgba(243, 182, 95, 0.42);
+  --jade: #76d6ba;
+  --jade-soft: rgba(118, 214, 186, 0.12);
+  --jade-line: rgba(118, 214, 186, 0.36);
+  --coral: #f18e7a;
+  --coral-soft: rgba(241, 142, 122, 0.12);
+  --coral-line: rgba(241, 142, 122, 0.38);
+  --blue: #8db9e6;
+  --blue-soft: rgba(141, 185, 230, 0.12);
+  --blue-line: rgba(141, 185, 230, 0.4);
+  --violet: #b6a6ea;
+  --danger: #ff9b85;
+
+  /* 字体 */
+  --font-ui: "IBM Plex Sans", "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Source Serif 4", "Iowan Old Style", "Songti SC", "Noto Serif SC", "STSong", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* 形状与节奏 */
+  --radius-xl: 24px;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+  --header-h: 62px;
+  --page-max: 1440px;
+  --shadow-console: 0 34px 80px -42px rgba(0, 0, 0, 0.85);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* 领域色：只用于小圆点、细线、标签文字，不大面积铺色 */
+.domain-genai { --domain-color: var(--amber); }
+.domain-edu { --domain-color: #bfd0a8; }
+.domain-edtech { --domain-color: var(--blue); }
+.domain-science { --domain-color: var(--violet); }
+.domain-ethics { --domain-color: var(--coral); }
+.domain-hk { --domain-color: var(--jade); }
+.domain-langtech { --domain-color: #e7a9c8; }
+.domain-health { --domain-color: #9ed6e8; }

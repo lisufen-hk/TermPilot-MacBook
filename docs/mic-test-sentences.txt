@@ -1,0 +1,9 @@
+# TermPilot 实时麦克风朗读稿（用于真实 Chrome / Edge 实测与 npm run eval:cai -- --ref）
+# 用法：
+#   npm run eval:cai -- --ref docs/mic-test-sentences.txt --hyp ~/Downloads/mic-session-YYYY-MM-DD-HH-MM-SS.json
+# 以 # 开头的行会被评测脚本忽略；其余每行一句，朗读时请逐句读完整。
+Artificial intelligence is transforming modern healthcare.
+Machine learning can improve medical diagnosis.
+Recent advances in natural language processing and neural networks have significantly improved machine translation.
+Speech recognition and deep learning are changing how interpreters work.
+An algorithm can suggest the right Chinese term in real time.

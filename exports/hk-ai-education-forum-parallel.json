@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "scenario": {
+    "id": "hk-ai-education-forum",
+    "kind": "real-excerpt",
+    "region": "hk",
+    "title": "AI 与高等教育：香港的行动",
+    "titleEn": "Speech by CE at 2026 International Academicians Hong Kong Forum (English only) (with video)",
+    "speaker": "香港特别行政区行政长官李家超（John Lee）",
+    "sourceUrl": "https://www.info.gov.hk/gia/general/202604/14/P2026041300506.htm",
+    "license": "© The Government of the Hong Kong Special Administrative Region. 据 info.gov.hk 重要告示，复制与分发须为非转售、内容准确并注明来源与版权；仅作非商业演示，公开或商用前请复核 ISD webcast 条款。",
+    "notice": "真实公开演讲节选 · 香港特区政府版权 · 仅演示用途",
+    "duration": 113.2,
+    "language": "en"
+  },
+  "segments": [
+    {
+      "id": "h01",
+      "start": 0.5,
+      "end": 9.3,
+      "startMs": 500,
+      "endMs": 9300,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "Hong Kong is taking forward the National AI+ Initiative by promoting \"industries for AI\" and \"AI for industries\".",
+      "zh": "香港正推行国家“人工智能+”行动，推动“人工智能产业化”和“产业人工智能化”。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "ai-plus-initiative",
+          "en": "AI+ Initiative",
+          "zhMandarin": "“人工智能+”行动",
+          "zhCantonese": "「人工智能+」行動",
+          "time": 3.43
+        },
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 6.86
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "start": 10.1,
+      "end": 19.8,
+      "startMs": 10100,
+      "endMs": 19800,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "As a key driver, the Hong Kong Artificial Intelligence Research and Development Institute will commence operation in the second half of this year.",
+      "zh": "作为重要推动力，香港人工智能研发院将于今年下半年开始运作。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "hong-kong-ai-rd-institute",
+          "en": "Hong Kong Artificial Intelligence Research and Development Institute",
+          "zhMandarin": "香港人工智能研发院",
+          "zhCantonese": "香港人工智能研發院",
+          "time": 12.21
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "start": 20.7,
+      "end": 29.1,
+      "startMs": 20700,
+      "endMs": 29100,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "The Institute will be tasked to promote AI+ development and transformation of R&D outcomes,",
+      "zh": "该研究院将负责推动“人工智能+”发展，并促进研发成果转化，",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "ai-plus-initiative",
+          "en": "AI+ Initiative",
+          "zhMandarin": "“人工智能+”行动",
+          "zhCantonese": "「人工智能+」行動",
+          "time": 24.9
+        },
+        {
+          "termId": "research-and-development",
+          "en": "research and development",
+          "zhMandarin": "研究与开发；研发",
+          "zhCantonese": "研究與開發；研發",
+          "time": 27.9
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "start": 29.1,
+      "end": 36.9,
+      "startMs": 29100,
+      "endMs": 36900,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "thereby empowering industries such as healthcare, legal services and finance to adopt AI.",
+      "zh": "从而助力医疗、法律服务和金融等行业采用人工智能。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "healthcare",
+          "en": "healthcare",
+          "zhMandarin": "医疗保健",
+          "zhCantonese": "醫療保健",
+          "time": 32.1
+        },
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 36.3
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "start": 38,
+      "end": 50.3,
+      "startMs": 38000,
+      "endMs": 50300,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "As part of the InnoHK initiative, the HKSAR Government established the Hong Kong Generative AI Research and Development Center in 2023.",
+      "zh": "作为 InnoHK 计划的一部分，香港特区政府于 2023 年成立了香港生成式人工智能研发中心。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "innohk",
+          "en": "InnoHK",
+          "zhMandarin": "InnoHK 研发平台",
+          "zhCantonese": "InnoHK 研發平台",
+          "time": 40.34
+        },
+        {
+          "termId": "hksar-government",
+          "en": "HKSAR Government",
+          "zhMandarin": "香港特别行政区政府",
+          "zhCantonese": "香港特別行政區政府",
+          "time": 42.1
+        },
+        {
+          "termId": "hk-generative-ai-rd-center",
+          "en": "Hong Kong Generative AI Research and Development Center",
+          "zhMandarin": "香港生成式人工智能研发中心",
+          "zhCantonese": "香港生成式人工智能研發中心",
+          "time": 44.44
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "start": 51.7,
+      "end": 61.5,
+      "startMs": 51700,
+      "endMs": 61500,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "The Center has successfully launched Hong Kong's first large language model, and a series of generative AI applications based on it.",
+      "zh": "该中心成功推出了香港首个大语言模型，以及一系列基于该模型的生成式人工智能应用。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "large-language-model",
+          "en": "large language model",
+          "zhMandarin": "大语言模型",
+          "zhCantonese": "大型語言模型",
+          "time": 55.43
+        },
+        {
+          "termId": "generative-ai",
+          "en": "generative AI",
+          "zhMandarin": "生成式人工智能",
+          "zhCantonese": "生成式人工智能",
+          "time": 58.7
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "start": 62,
+      "end": 71.7,
+      "startMs": 62000,
+      "endMs": 71700,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "HKChat, the generative AI chatbot created by the Center, has over 700,000 local registered users.",
+      "zh": "由该中心开发的生成式人工智能聊天机器人“港话通”（HKChat），已有超过 70 万名本地注册用户。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "hkchat",
+          "en": "HKChat",
+          "zhMandarin": "港话通（HKChat）",
+          "zhCantonese": "港話通（HKChat）",
+          "time": 62
+        },
+        {
+          "termId": "generative-ai",
+          "en": "generative AI",
+          "zhMandarin": "生成式人工智能",
+          "zhCantonese": "生成式人工智能",
+          "time": 63.29
+        },
+        {
+          "termId": "chatbot",
+          "en": "chatbot",
+          "zhMandarin": "聊天机器人",
+          "zhCantonese": "聊天機械人",
+          "time": 64.59
+        }
+      ]
+    },
+    {
+      "id": "h08",
+      "start": 72.8,
+      "end": 78.5,
+      "startMs": 72800,
+      "endMs": 78500,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "We are committed to nurturing a new generation of users, and innovators of AI.",
+      "zh": "我们致力于培养新一代人工智能用户和创新者。",
+      "difficulty": 2,
+      "termTags": [
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 78.09
+        }
+      ]
+    },
+    {
+      "id": "h09",
+      "start": 79.8,
+      "end": 92.8,
+      "startMs": 79800,
+      "endMs": 92800,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "The HKSAR Government endeavours to have at least 35 per cent of the students in our publicly funded universities studying STEAM-related subjects by the next academic year.",
+      "zh": "香港特区政府力争在下一学年，让公帑资助大学中至少 35% 的学生修读 STEAM 相关学科。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "hksar-government",
+          "en": "HKSAR Government",
+          "zhMandarin": "香港特别行政区政府",
+          "zhCantonese": "香港特別行政區政府",
+          "time": 80.28
+        },
+        {
+          "termId": "publicly-funded-universities",
+          "en": "publicly funded universities",
+          "zhMandarin": "公帑资助大学",
+          "zhCantonese": "公帑資助大學",
+          "time": 87.5
+        },
+        {
+          "termId": "steam-education",
+          "en": "STEAM education",
+          "zhMandarin": "STEAM 教育；STEAM 相关学科",
+          "zhCantonese": "STEAM 教育；STEAM 相關學科",
+          "time": 89.43
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "start": 93.8,
+      "end": 107.6,
+      "startMs": 93800,
+      "endMs": 107600,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "We have also introduced the Hong Kong Future Talents Scholarship Scheme for Advanced Studies to attract more local students to pursue advanced studies in areas crucial to the development of Hong Kong,",
+      "zh": "我们还推出了香港未来人才深造奖学金计划，吸引更多本地学生到对香港发展至关重要的领域深造，",
+      "difficulty": 5,
+      "termTags": [
+        {
+          "termId": "hk-future-talents-scholarship",
+          "en": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies",
+          "zhMandarin": "香港未来人才深造奖学金计划",
+          "zhCantonese": "香港未來人才深造獎學金計劃",
+          "time": 95.96
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "start": 107.6,
+      "end": 112.5,
+      "startMs": 107600,
+      "endMs": 112500,
+      "speaker": "李家超（John Lee）",
+      "speakerRole": "香港特别行政区行政长官",
+      "en": "with science, technology and digital transformation very much included.",
+      "zh": "其中尤其包括科学、科技和数字化转型。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "digital-transformation",
+          "en": "digital transformation",
+          "zhMandarin": "数字化转型",
+          "zhCantonese": "數碼轉型",
+          "time": 109.78
+        }
+      ]
+    }
+  ]
+}

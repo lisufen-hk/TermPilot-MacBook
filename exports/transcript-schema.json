@@ -1,0 +1,1591 @@
+{
+  "schema": "termpilot.transcript.v1",
+  "generatedBy": "scripts/build-exports.mjs",
+  "prompt_latency_ms": 300,
+  "scenarios": {
+    "ted-ai-education": {
+      "schema": "termpilot.transcript.v1",
+      "scenario": {
+        "id": "ted-ai-education",
+        "kind": "real-excerpt",
+        "region": null,
+        "title": "AI 能否拯救（而非摧毁）教育？",
+        "title_en": "How AI could save (not destroy) education",
+        "language": "en",
+        "duration_ms": 130500,
+        "audio": "assets/audio/ted-sal-khan-ai-education.m4a",
+        "source_url": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education",
+        "source_label": "TED 原页面",
+        "video_url": "",
+        "published_date": "",
+        "license": "TED 演讲片段，仅作非商业演示。TED 演讲通常以 CC BY-NC-ND 4.0 发布；公开或商用前请复核 TED 官方条款。",
+        "notice": "真实公开演讲节选 · 仅演示用途（非商业）"
+      },
+      "participants": [
+        {
+          "id": "spk-01",
+          "name": "Sal Khan",
+          "role": "演讲者"
+        }
+      ],
+      "segments": [
+        {
+          "id": "t01",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 1000,
+          "end_ms": 9200,
+          "text": "So anyone who's been paying attention for the last few months has been seeing headlines like this, especially in education.",
+          "zh_reference": "所以，过去几个月里，只要你在关注新闻，就会看到这样的头条——教育领域尤其如此。",
+          "difficulty": 2,
+          "terms": [
+            {
+              "term_id": "education",
+              "surface": "education",
+              "start_ms": 8790,
+              "end_ms": 9200,
+              "prompt_latency_ms": 300,
+              "en": "education",
+              "zh_mandarin": "教育",
+              "zh_cantonese": "教育",
+              "domain": "教育通用",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「education」",
+                "evidence": [
+                  {
+                    "sentenceId": "t01",
+                    "relation": "self",
+                    "surface": "education"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t02",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 9200,
+          "end_ms": 16500,
+          "text": "The thesis has been: students are going to be using ChatGPT and other forms of AI to cheat, do their assignments.",
+          "zh_reference": "主流论调一直是：学生会用 ChatGPT 和其他形式的人工智能来作弊、代写作业。",
+          "difficulty": 2,
+          "terms": [
+            {
+              "term_id": "chatgpt",
+              "surface": "ChatGPT",
+              "start_ms": 12676,
+              "end_ms": 13024,
+              "prompt_latency_ms": 300,
+              "en": "ChatGPT",
+              "zh_mandarin": "ChatGPT（对话式人工智能助手）",
+              "zh_cantonese": "ChatGPT（對話式人工智能助手）",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「ChatGPT」",
+                "evidence": [
+                  {
+                    "sentenceId": "t02",
+                    "relation": "self",
+                    "surface": "ChatGPT"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "AI",
+              "start_ms": 14414,
+              "end_ms": 14762,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "domain-context",
+                "label": "邻句语境",
+                "confidence": "medium",
+                "detail": "同句出现「ChatGPT」（同领域：生成式 AI），确认此处「AI」指 artificial intelligence",
+                "evidence": [
+                  {
+                    "sentenceId": "t02",
+                    "relation": "self",
+                    "surface": "AI"
+                  },
+                  {
+                    "sentenceId": "t02",
+                    "relation": "same",
+                    "surface": "ChatGPT"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "cheating",
+              "surface": "cheat",
+              "start_ms": 15110,
+              "end_ms": 15457,
+              "prompt_latency_ms": 300,
+              "en": "cheating",
+              "zh_mandarin": "作弊",
+              "zh_cantonese": "出貓（粵語口語）；作弊（書面語）",
+              "domain": "治理与伦理",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「cheat」（标准形式：cheating）",
+                "evidence": [
+                  {
+                    "sentenceId": "t02",
+                    "relation": "self",
+                    "surface": "cheat"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "assignment",
+              "surface": "assignments",
+              "start_ms": 16152,
+              "end_ms": 16500,
+              "prompt_latency_ms": 300,
+              "en": "assignment",
+              "zh_mandarin": "作业",
+              "zh_cantonese": "功課",
+              "domain": "教育通用",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「assignments」（标准形式：assignment）",
+                "evidence": [
+                  {
+                    "sentenceId": "t02",
+                    "relation": "self",
+                    "surface": "assignments"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t03",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 16500,
+          "end_ms": 17900,
+          "text": "They're not going to learn.",
+          "zh_reference": "他们什么都学不到。",
+          "difficulty": 1,
+          "terms": []
+        },
+        {
+          "id": "t04",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 17900,
+          "end_ms": 21900,
+          "text": "And it's going to completely undermine education as we know it.",
+          "zh_reference": "而这会彻底动摇我们所熟知的教育。",
+          "difficulty": 2,
+          "terms": [
+            {
+              "term_id": "education",
+              "surface": "education",
+              "start_ms": 20082,
+              "end_ms": 20445,
+              "prompt_latency_ms": 300,
+              "en": "education",
+              "zh_mandarin": "教育",
+              "zh_cantonese": "教育",
+              "domain": "教育通用",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「education」",
+                "evidence": [
+                  {
+                    "sentenceId": "t04",
+                    "relation": "self",
+                    "surface": "education"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t05",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 21900,
+          "end_ms": 30200,
+          "text": "Now, what I'm going to argue today is not only are there ways to mitigate all of that, if we put the right guardrails, we do the right things, we can mitigate it.",
+          "zh_reference": "今天我想论证的是：这一切并非无法缓解——只要设置好正确的安全护栏，采取正确的做法，我们就能减轻这些影响。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "guardrail",
+              "surface": "guardrails",
+              "start_ms": 27685,
+              "end_ms": 27936,
+              "prompt_latency_ms": 300,
+              "en": "guardrail",
+              "zh_mandarin": "安全护栏；防护机制",
+              "zh_cantonese": "安全護欄；防護機制",
+              "domain": "治理与伦理",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「guardrails」（标准形式：guardrail）",
+                "evidence": [
+                  {
+                    "sentenceId": "t05",
+                    "relation": "self",
+                    "surface": "guardrails"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t06",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 30200,
+          "end_ms": 39300,
+          "text": "But I think we're at the cusp of using AI for probably the biggest positive transformation that education has ever seen.",
+          "zh_reference": "但我认为，我们正处在一个拐点上：人工智能很可能将带来教育有史以来最大的一次积极变革。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "AI",
+              "start_ms": 34100,
+              "end_ms": 34533,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "coref-next",
+                "label": "后文呼应",
+                "confidence": "high",
+                "detail": "下一句（t07）出现完整形式「artificially intelligent」，与本句「AI」指向同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "t06",
+                    "relation": "self",
+                    "surface": "AI"
+                  },
+                  {
+                    "sentenceId": "t07",
+                    "relation": "next1",
+                    "surface": "artificially intelligent"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "education",
+              "surface": "education",
+              "start_ms": 37567,
+              "end_ms": 38000,
+              "prompt_latency_ms": 300,
+              "en": "education",
+              "zh_mandarin": "教育",
+              "zh_cantonese": "教育",
+              "domain": "教育通用",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「education」",
+                "evidence": [
+                  {
+                    "sentenceId": "t06",
+                    "relation": "self",
+                    "surface": "education"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t07",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 39300,
+          "end_ms": 47700,
+          "text": "And the way we're going to do that is by giving every student on the planet an artificially intelligent but amazing personal tutor.",
+          "zh_reference": "而实现这一目标的方式，就是让地球上每一个学生都拥有一位由人工智能驱动、却极其出色的个人导师。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "artificially intelligent",
+              "start_ms": 45509,
+              "end_ms": 46239,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「artificially intelligent」（标准形式：artificial intelligence）",
+                "evidence": [
+                  {
+                    "sentenceId": "t07",
+                    "relation": "self",
+                    "surface": "artificially intelligent"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "personal-tutor",
+              "surface": "personal tutor",
+              "start_ms": 46970,
+              "end_ms": 47700,
+              "prompt_latency_ms": 300,
+              "en": "personal tutor",
+              "zh_mandarin": "个人导师；私人家教",
+              "zh_cantonese": "私人補習老師；個人導師",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「personal tutor」",
+                "evidence": [
+                  {
+                    "sentenceId": "t07",
+                    "relation": "self",
+                    "surface": "personal tutor"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t08",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 47700,
+          "end_ms": 54300,
+          "text": "And we're going to give every teacher on the planet an amazing, artificially intelligent teaching assistant.",
+          "zh_reference": "我们还要让地球上每一位教师都拥有一位出色的人工智能教学助理。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "artificially intelligent",
+              "start_ms": 52650,
+              "end_ms": 53475,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「artificially intelligent」（标准形式：artificial intelligence）",
+                "evidence": [
+                  {
+                    "sentenceId": "t08",
+                    "relation": "self",
+                    "surface": "artificially intelligent"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "teaching-assistant",
+              "surface": "teaching assistant",
+              "start_ms": 53475,
+              "end_ms": 54300,
+              "prompt_latency_ms": 300,
+              "en": "teaching assistant",
+              "zh_mandarin": "教学助理；助教",
+              "zh_cantonese": "教學助理；助教",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「teaching assistant」（缩写 TA）",
+                "evidence": [
+                  {
+                    "sentenceId": "t08",
+                    "relation": "self",
+                    "surface": "teaching assistant"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t09",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 54300,
+          "end_ms": 60600,
+          "text": "And just to appreciate how big of a deal it would be to give everyone a personal tutor,",
+          "zh_reference": "为了让大家理解，让每个人都拥有一位个人导师是多么了不起的一件事，",
+          "difficulty": 2,
+          "terms": [
+            {
+              "term_id": "personal-tutor",
+              "surface": "personal tutor",
+              "start_ms": 59900,
+              "end_ms": 60600,
+              "prompt_latency_ms": 300,
+              "en": "personal tutor",
+              "zh_mandarin": "个人导师；私人家教",
+              "zh_cantonese": "私人補習老師；個人導師",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「personal tutor」",
+                "evidence": [
+                  {
+                    "sentenceId": "t09",
+                    "relation": "self",
+                    "surface": "personal tutor"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 60600,
+          "end_ms": 69100,
+          "text": "I show you this clip from Benjamin Bloom's 1984 2 sigma study, or he called it the '2 sigma problem.'",
+          "zh_reference": "我给大家看一段本杰明·布鲁姆 1984 年“二西格玛研究”的片段——他称之为“二西格玛问题”。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "two-sigma-problem",
+              "surface": "2 sigma",
+              "start_ms": 64425,
+              "end_ms": 65275,
+              "prompt_latency_ms": 300,
+              "en": "2 sigma problem",
+              "zh_mandarin": "二西格玛问题",
+              "zh_cantonese": "二西格瑪問題（兩個標準差問題）",
+              "domain": "学习科学",
+              "context": {
+                "kind": "coref-same",
+                "label": "本句呼应",
+                "confidence": "high",
+                "detail": "本句后文出现完整形式「2 sigma problem」，「2 sigma」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "t10",
+                    "relation": "self",
+                    "surface": "2 sigma"
+                  },
+                  {
+                    "sentenceId": "t10",
+                    "relation": "same-later",
+                    "surface": "2 sigma problem"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 69100,
+          "end_ms": 73300,
+          "text": "The 2 sigma comes from two standard deviation, sigma, the symbol for standard deviation.",
+          "zh_reference": "所谓“二西格玛”，来自两个标准差；西格玛（sigma）就是标准差的符号。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "two-sigma-problem",
+              "surface": "2 sigma",
+              "start_ms": 69400,
+              "end_ms": 70000,
+              "prompt_latency_ms": 300,
+              "en": "2 sigma problem",
+              "zh_mandarin": "二西格玛问题",
+              "zh_cantonese": "二西格瑪問題（兩個標準差問題）",
+              "domain": "学习科学",
+              "context": {
+                "kind": "coref-prev",
+                "label": "前文呼应",
+                "confidence": "high",
+                "detail": "前 1 句（t10）出现完整形式「2 sigma problem」，本句「2 sigma」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "t11",
+                    "relation": "self",
+                    "surface": "2 sigma"
+                  },
+                  {
+                    "sentenceId": "t10",
+                    "relation": "prev1",
+                    "surface": "2 sigma problem"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "standard-deviation",
+              "surface": "standard deviation",
+              "start_ms": 70900,
+              "end_ms": 71500,
+              "prompt_latency_ms": 300,
+              "en": "standard deviation",
+              "zh_mandarin": "标准差",
+              "zh_cantonese": "標準差",
+              "domain": "学习科学",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「standard deviation」",
+                "evidence": [
+                  {
+                    "sentenceId": "t11",
+                    "relation": "self",
+                    "surface": "standard deviation"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 73300,
+          "end_ms": 82800,
+          "text": "And he had good data that showed that look, a normal distribution, that's the one that you see in the traditional bell curve right in the middle, that's how the world kind of sorts itself out.",
+          "zh_reference": "他掌握了很好的数据，数据表明：看，这就是正态分布，也就是传统钟形曲线正中间的那条曲线——世界大体上就是这样分层的。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "normal-distribution",
+              "surface": "normal distribution",
+              "start_ms": 75939,
+              "end_ms": 76467,
+              "prompt_latency_ms": 300,
+              "en": "normal distribution",
+              "zh_mandarin": "正态分布",
+              "zh_cantonese": "正態分佈",
+              "domain": "学习科学",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「normal distribution」",
+                "evidence": [
+                  {
+                    "sentenceId": "t12",
+                    "relation": "self",
+                    "surface": "normal distribution"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "bell-curve",
+              "surface": "bell curve",
+              "start_ms": 78842,
+              "end_ms": 79369,
+              "prompt_latency_ms": 300,
+              "en": "bell curve",
+              "zh_mandarin": "钟形曲线",
+              "zh_cantonese": "鐘形曲線",
+              "domain": "学习科学",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「bell curve」",
+                "evidence": [
+                  {
+                    "sentenceId": "t12",
+                    "relation": "self",
+                    "surface": "bell curve"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t13",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 82800,
+          "end_ms": 90900,
+          "text": "That if you were to give personal 1-to-1 to tutoring for students, then you could actually get a distribution that looks like that, right.",
+          "zh_reference": "而如果你对学生进行一对一的个别辅导，你实际上就能得到像右边那样的分布曲线，对吧。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "one-to-one-tutoring",
+              "surface": "1-to-1 to tutoring",
+              "start_ms": 85163,
+              "end_ms": 86175,
+              "prompt_latency_ms": 300,
+              "en": "one-to-one tutoring",
+              "zh_mandarin": "一对一辅导",
+              "zh_cantonese": "一對一補習；個別指導",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「1-to-1 to tutoring」（标准形式：one-to-one tutoring）",
+                "evidence": [
+                  {
+                    "sentenceId": "t13",
+                    "relation": "self",
+                    "surface": "1-to-1 to tutoring"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t14",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 90900,
+          "end_ms": 96200,
+          "text": "It says tutorial 1-to-1 with the asterisks, like, that right distribution, a two standard-deviation improvement.",
+          "zh_reference": "图上写着“一对一辅导”，后面带着星号；右边那条分布曲线，代表两个标准差的提升。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "one-to-one-tutoring",
+              "surface": "1-to-1",
+              "start_ms": 91960,
+              "end_ms": 92313,
+              "prompt_latency_ms": 300,
+              "en": "one-to-one tutoring",
+              "zh_mandarin": "一对一辅导",
+              "zh_cantonese": "一對一補習；個別指導",
+              "domain": "教育技术",
+              "context": {
+                "kind": "coref-prev",
+                "label": "前文呼应",
+                "confidence": "high",
+                "detail": "前 1 句（t13）出现完整形式「1-to-1 to tutoring」，本句「1-to-1」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "t14",
+                    "relation": "self",
+                    "surface": "1-to-1"
+                  },
+                  {
+                    "sentenceId": "t13",
+                    "relation": "prev1",
+                    "surface": "1-to-1 to tutoring"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "standard-deviation",
+              "surface": "standard-deviation",
+              "start_ms": 95493,
+              "end_ms": 95847,
+              "prompt_latency_ms": 300,
+              "en": "standard deviation",
+              "zh_mandarin": "标准差",
+              "zh_cantonese": "標準差",
+              "domain": "学习科学",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「standard deviation」",
+                "evidence": [
+                  {
+                    "sentenceId": "t14",
+                    "relation": "self",
+                    "surface": "standard-deviation"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t15",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 96200,
+          "end_ms": 101700,
+          "text": "Just to put that in plain language, that could take your average student and turn them into an exceptional student.",
+          "zh_reference": "用大白话说，这能把一个中等水平的学生变成一名出类拔萃的学生。",
+          "difficulty": 2,
+          "terms": []
+        },
+        {
+          "id": "t16",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 101700,
+          "end_ms": 107300,
+          "text": "It can take your below-average student and turn them into an above-average student.",
+          "zh_reference": "它能把一名低于平均水平的学生，变成一名高于平均水平的学生。",
+          "difficulty": 2,
+          "terms": []
+        },
+        {
+          "id": "t17",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 107300,
+          "end_ms": 115200,
+          "text": "Now the reason why he framed it as a problem, was he said, well, this is all good, but how do you actually scale group instruction this way?",
+          "zh_reference": "他之所以把它称为一个“问题”，是因为他说：这一切固然很好，但你怎样才能用这种方式大规模开展集体授课呢？",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "group-instruction",
+              "surface": "group instruction",
+              "start_ms": 114071,
+              "end_ms": 114636,
+              "prompt_latency_ms": 300,
+              "en": "group instruction",
+              "zh_mandarin": "集体授课；班组教学",
+              "zh_cantonese": "集體授課；班級教學",
+              "domain": "学习科学",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「group instruction」",
+                "evidence": [
+                  {
+                    "sentenceId": "t17",
+                    "relation": "self",
+                    "surface": "group instruction"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t18",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 115200,
+          "end_ms": 118900,
+          "text": "How do you actually give it to everyone in an economic way?",
+          "zh_reference": "你怎样才能以经济上可行的方式，把它提供给每一个人呢？",
+          "difficulty": 3,
+          "terms": []
+        },
+        {
+          "id": "t19",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 118900,
+          "end_ms": 122600,
+          "text": "What I'm about to show you is I think the first moves towards doing that.",
+          "zh_reference": "我接下来要展示的，我认为就是朝这个方向迈出的第一步。",
+          "difficulty": 3,
+          "terms": []
+        },
+        {
+          "id": "t20",
+          "speaker_id": "spk-01",
+          "speaker": "Sal Khan",
+          "speaker_role": "演讲者",
+          "start_ms": 122600,
+          "end_ms": 130400,
+          "text": "Obviously, we've been trying to approximate it in some way at Khan Academy for over a decade now, but I think we're at the cusp of accelerating it dramatically.",
+          "zh_reference": "显然，十多年来，我们一直在可汗学院尝试以某种方式逼近这个目标；但我认为，我们正处在一个即将大幅加速的拐点上。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "khan-academy",
+              "surface": "Khan Academy",
+              "start_ms": 125559,
+              "end_ms": 126097,
+              "prompt_latency_ms": 300,
+              "en": "Khan Academy",
+              "zh_mandarin": "可汗学院",
+              "zh_cantonese": "可汗學院",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「Khan Academy」",
+                "evidence": [
+                  {
+                    "sentenceId": "t20",
+                    "relation": "self",
+                    "surface": "Khan Academy"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "hk-ai-education-forum": {
+      "schema": "termpilot.transcript.v1",
+      "scenario": {
+        "id": "hk-ai-education-forum",
+        "kind": "real-excerpt",
+        "region": "hk",
+        "title": "AI 与高等教育：香港的行动",
+        "title_en": "Speech by CE at 2026 International Academicians Hong Kong Forum (English only) (with video)",
+        "language": "en",
+        "duration_ms": 113200,
+        "audio": "assets/audio/hk-ce-ai-education-forum.m4a",
+        "source_url": "https://www.info.gov.hk/gia/general/202604/14/P2026041300506.htm",
+        "source_label": "政府新闻处新闻稿（info.gov.hk）",
+        "video_url": "https://isd.wecast.hk/vod/?id=19038",
+        "published_date": "2026-04-14",
+        "license": "© The Government of the Hong Kong Special Administrative Region. 据 info.gov.hk 重要告示，复制与分发须为非转售、内容准确并注明来源与版权；仅作非商业演示，公开或商用前请复核 ISD webcast 条款。",
+        "notice": "真实公开演讲节选 · 香港特区政府版权 · 仅演示用途"
+      },
+      "participants": [
+        {
+          "id": "spk-01",
+          "name": "李家超（John Lee）",
+          "role": "香港特别行政区行政长官"
+        }
+      ],
+      "segments": [
+        {
+          "id": "h01",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 500,
+          "end_ms": 9300,
+          "text": "Hong Kong is taking forward the National AI+ Initiative by promoting \"industries for AI\" and \"AI for industries\".",
+          "zh_reference": "香港正推行国家“人工智能+”行动，推动“人工智能产业化”和“产业人工智能化”。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "ai-plus-initiative",
+              "surface": "National AI+ Initiative",
+              "start_ms": 3433,
+              "end_ms": 4900,
+              "prompt_latency_ms": 300,
+              "en": "AI+ Initiative",
+              "zh_mandarin": "“人工智能+”行动",
+              "zh_cantonese": "「人工智能+」行動",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「National AI+ Initiative」（标准形式：AI+ Initiative）",
+                "evidence": [
+                  {
+                    "sentenceId": "h01",
+                    "relation": "self",
+                    "surface": "National AI+ Initiative"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "AI",
+              "start_ms": 6856,
+              "end_ms": 7344,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "coref-next",
+                "label": "后文呼应",
+                "confidence": "high",
+                "detail": "下一句（h02）出现完整形式「Artificial Intelligence」，与本句「AI」指向同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "h01",
+                    "relation": "self",
+                    "surface": "AI"
+                  },
+                  {
+                    "sentenceId": "h02",
+                    "relation": "next1",
+                    "surface": "Artificial Intelligence"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h02",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 10100,
+          "end_ms": 19800,
+          "text": "As a key driver, the Hong Kong Artificial Intelligence Research and Development Institute will commence operation in the second half of this year.",
+          "zh_reference": "作为重要推动力，香港人工智能研发院将于今年下半年开始运作。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "hong-kong-ai-rd-institute",
+              "surface": "Hong Kong Artificial Intelligence Research and Development Institute",
+              "start_ms": 12209,
+              "end_ms": 15583,
+              "prompt_latency_ms": 300,
+              "en": "Hong Kong Artificial Intelligence Research and Development Institute",
+              "zh_mandarin": "香港人工智能研发院",
+              "zh_cantonese": "香港人工智能研發院",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「Hong Kong Artificial Intelligence Research and Development Institute」（缩写 AIRDI）",
+                "evidence": [
+                  {
+                    "sentenceId": "h02",
+                    "relation": "self",
+                    "surface": "Hong Kong Artificial Intelligence Research and Development Institute"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h03",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 20700,
+          "end_ms": 29100,
+          "text": "The Institute will be tasked to promote AI+ development and transformation of R&D outcomes,",
+          "zh_reference": "该研究院将负责推动“人工智能+”发展，并促进研发成果转化，",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "ai-plus-initiative",
+              "surface": "AI+",
+              "start_ms": 24900,
+              "end_ms": 25500,
+              "prompt_latency_ms": 300,
+              "en": "AI+ Initiative",
+              "zh_mandarin": "“人工智能+”行动",
+              "zh_cantonese": "「人工智能+」行動",
+              "domain": "香港场景",
+              "context": {
+                "kind": "coref-prev",
+                "label": "前文呼应",
+                "confidence": "high",
+                "detail": "前 2 句（h01）出现完整形式「National AI+ Initiative」，本句「AI+」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "h03",
+                    "relation": "self",
+                    "surface": "AI+"
+                  },
+                  {
+                    "sentenceId": "h01",
+                    "relation": "prev2",
+                    "surface": "National AI+ Initiative"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "research-and-development",
+              "surface": "R&D",
+              "start_ms": 27900,
+              "end_ms": 28500,
+              "prompt_latency_ms": 300,
+              "en": "research and development",
+              "zh_mandarin": "研究与开发；研发",
+              "zh_cantonese": "研究與開發；研發",
+              "domain": "香港场景",
+              "context": {
+                "kind": "coref-prev",
+                "label": "前文呼应",
+                "confidence": "high",
+                "detail": "前 1 句（h02）出现完整形式「Research and Development」，本句「R&D」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "h03",
+                    "relation": "self",
+                    "surface": "R&D"
+                  },
+                  {
+                    "sentenceId": "h02",
+                    "relation": "prev1",
+                    "surface": "Research and Development"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h04",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 29100,
+          "end_ms": 36900,
+          "text": "thereby empowering industries such as healthcare, legal services and finance to adopt AI.",
+          "zh_reference": "从而助力医疗、法律服务和金融等行业采用人工智能。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "healthcare",
+              "surface": "healthcare",
+              "start_ms": 32100,
+              "end_ms": 32700,
+              "prompt_latency_ms": 300,
+              "en": "healthcare",
+              "zh_mandarin": "医疗保健",
+              "zh_cantonese": "醫療保健",
+              "domain": "医疗健康",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「healthcare」",
+                "evidence": [
+                  {
+                    "sentenceId": "h04",
+                    "relation": "self",
+                    "surface": "healthcare"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "AI",
+              "start_ms": 36300,
+              "end_ms": 36900,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "coref-prev",
+                "label": "前文呼应",
+                "confidence": "high",
+                "detail": "前 2 句（h02）出现完整形式「Artificial Intelligence」，本句「AI」沿用同一术语",
+                "evidence": [
+                  {
+                    "sentenceId": "h04",
+                    "relation": "self",
+                    "surface": "AI"
+                  },
+                  {
+                    "sentenceId": "h02",
+                    "relation": "prev2",
+                    "surface": "Artificial Intelligence"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h05",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 38000,
+          "end_ms": 50300,
+          "text": "As part of the InnoHK initiative, the HKSAR Government established the Hong Kong Generative AI Research and Development Center in 2023.",
+          "zh_reference": "作为 InnoHK 计划的一部分，香港特区政府于 2023 年成立了香港生成式人工智能研发中心。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "innohk",
+              "surface": "InnoHK initiative",
+              "start_ms": 40343,
+              "end_ms": 41514,
+              "prompt_latency_ms": 300,
+              "en": "InnoHK",
+              "zh_mandarin": "InnoHK 研发平台",
+              "zh_cantonese": "InnoHK 研發平台",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「InnoHK initiative」（标准形式：InnoHK）",
+                "evidence": [
+                  {
+                    "sentenceId": "h05",
+                    "relation": "self",
+                    "surface": "InnoHK initiative"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "hksar-government",
+              "surface": "HKSAR Government",
+              "start_ms": 42100,
+              "end_ms": 43271,
+              "prompt_latency_ms": 300,
+              "en": "HKSAR Government",
+              "zh_mandarin": "香港特别行政区政府",
+              "zh_cantonese": "香港特別行政區政府",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「HKSAR Government」",
+                "evidence": [
+                  {
+                    "sentenceId": "h05",
+                    "relation": "self",
+                    "surface": "HKSAR Government"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "hk-generative-ai-rd-center",
+              "surface": "Hong Kong Generative AI Research and Development Center",
+              "start_ms": 44443,
+              "end_ms": 49129,
+              "prompt_latency_ms": 300,
+              "en": "Hong Kong Generative AI Research and Development Center",
+              "zh_mandarin": "香港生成式人工智能研发中心",
+              "zh_cantonese": "香港生成式人工智能研發中心",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「Hong Kong Generative AI Research and Development Center」（缩写 HKGAI）",
+                "evidence": [
+                  {
+                    "sentenceId": "h05",
+                    "relation": "self",
+                    "surface": "Hong Kong Generative AI Research and Development Center"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h06",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 51700,
+          "end_ms": 61500,
+          "text": "The Center has successfully launched Hong Kong's first large language model, and a series of generative AI applications based on it.",
+          "zh_reference": "该中心成功推出了香港首个大语言模型，以及一系列基于该模型的生成式人工智能应用。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "large-language-model",
+              "surface": "large language model",
+              "start_ms": 55433,
+              "end_ms": 56833,
+              "prompt_latency_ms": 300,
+              "en": "large language model",
+              "zh_mandarin": "大语言模型",
+              "zh_cantonese": "大型語言模型",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「large language model」（缩写 LLM）",
+                "evidence": [
+                  {
+                    "sentenceId": "h06",
+                    "relation": "self",
+                    "surface": "large language model"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "generative-ai",
+              "surface": "generative AI",
+              "start_ms": 58700,
+              "end_ms": 59633,
+              "prompt_latency_ms": 300,
+              "en": "generative AI",
+              "zh_mandarin": "生成式人工智能",
+              "zh_cantonese": "生成式人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「generative AI」（缩写 GenAI）",
+                "evidence": [
+                  {
+                    "sentenceId": "h06",
+                    "relation": "self",
+                    "surface": "generative AI"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h07",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 62000,
+          "end_ms": 71700,
+          "text": "HKChat, the generative AI chatbot created by the Center, has over 700,000 local registered users.",
+          "zh_reference": "由该中心开发的生成式人工智能聊天机器人“港话通”（HKChat），已有超过 70 万名本地注册用户。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "hkchat",
+              "surface": "HKChat",
+              "start_ms": 62000,
+              "end_ms": 62647,
+              "prompt_latency_ms": 300,
+              "en": "HKChat",
+              "zh_mandarin": "港话通（HKChat）",
+              "zh_cantonese": "港話通（HKChat）",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「HKChat」",
+                "evidence": [
+                  {
+                    "sentenceId": "h07",
+                    "relation": "self",
+                    "surface": "HKChat"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "generative-ai",
+              "surface": "generative AI",
+              "start_ms": 63293,
+              "end_ms": 64587,
+              "prompt_latency_ms": 300,
+              "en": "generative AI",
+              "zh_mandarin": "生成式人工智能",
+              "zh_cantonese": "生成式人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「generative AI」（缩写 GenAI）",
+                "evidence": [
+                  {
+                    "sentenceId": "h07",
+                    "relation": "self",
+                    "surface": "generative AI"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "chatbot",
+              "surface": "chatbot",
+              "start_ms": 64587,
+              "end_ms": 65233,
+              "prompt_latency_ms": 300,
+              "en": "chatbot",
+              "zh_mandarin": "聊天机器人",
+              "zh_cantonese": "聊天機械人",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「chatbot」",
+                "evidence": [
+                  {
+                    "sentenceId": "h07",
+                    "relation": "self",
+                    "surface": "chatbot"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h08",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 72800,
+          "end_ms": 78500,
+          "text": "We are committed to nurturing a new generation of users, and innovators of AI.",
+          "zh_reference": "我们致力于培养新一代人工智能用户和创新者。",
+          "difficulty": 2,
+          "terms": [
+            {
+              "term_id": "artificial-intelligence",
+              "surface": "AI",
+              "start_ms": 78093,
+              "end_ms": 78500,
+              "prompt_latency_ms": 300,
+              "en": "artificial intelligence",
+              "zh_mandarin": "人工智能",
+              "zh_cantonese": "人工智能",
+              "domain": "生成式 AI",
+              "context": {
+                "kind": "domain-context",
+                "label": "邻句语境",
+                "confidence": "medium",
+                "detail": "前 1 句（h07）出现「generative AI」（同领域：生成式 AI），确认此处「AI」指 artificial intelligence",
+                "evidence": [
+                  {
+                    "sentenceId": "h08",
+                    "relation": "self",
+                    "surface": "AI"
+                  },
+                  {
+                    "sentenceId": "h07",
+                    "relation": "prev1",
+                    "surface": "generative AI"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h09",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 79800,
+          "end_ms": 92800,
+          "text": "The HKSAR Government endeavours to have at least 35 per cent of the students in our publicly funded universities studying STEAM-related subjects by the next academic year.",
+          "zh_reference": "香港特区政府力争在下一学年，让公帑资助大学中至少 35% 的学生修读 STEAM 相关学科。",
+          "difficulty": 4,
+          "terms": [
+            {
+              "term_id": "hksar-government",
+              "surface": "HKSAR Government",
+              "start_ms": 80281,
+              "end_ms": 81244,
+              "prompt_latency_ms": 300,
+              "en": "HKSAR Government",
+              "zh_mandarin": "香港特别行政区政府",
+              "zh_cantonese": "香港特別行政區政府",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「HKSAR Government」",
+                "evidence": [
+                  {
+                    "sentenceId": "h09",
+                    "relation": "self",
+                    "surface": "HKSAR Government"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "publicly-funded-universities",
+              "surface": "publicly funded universities",
+              "start_ms": 87504,
+              "end_ms": 88948,
+              "prompt_latency_ms": 300,
+              "en": "publicly funded universities",
+              "zh_mandarin": "公帑资助大学",
+              "zh_cantonese": "公帑資助大學",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「publicly funded universities」",
+                "evidence": [
+                  {
+                    "sentenceId": "h09",
+                    "relation": "self",
+                    "surface": "publicly funded universities"
+                  }
+                ]
+              }
+            },
+            {
+              "term_id": "steam-education",
+              "surface": "STEAM-related subjects",
+              "start_ms": 89430,
+              "end_ms": 90393,
+              "prompt_latency_ms": 300,
+              "en": "STEAM education",
+              "zh_mandarin": "STEAM 教育；STEAM 相关学科",
+              "zh_cantonese": "STEAM 教育；STEAM 相關學科",
+              "domain": "教育技术",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整形式「STEAM-related subjects」（标准形式：STEAM education）",
+                "evidence": [
+                  {
+                    "sentenceId": "h09",
+                    "relation": "self",
+                    "surface": "STEAM-related subjects"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h10",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 93800,
+          "end_ms": 107600,
+          "text": "We have also introduced the Hong Kong Future Talents Scholarship Scheme for Advanced Studies to attract more local students to pursue advanced studies in areas crucial to the development of Hong Kong,",
+          "zh_reference": "我们还推出了香港未来人才深造奖学金计划，吸引更多本地学生到对香港发展至关重要的领域深造，",
+          "difficulty": 5,
+          "terms": [
+            {
+              "term_id": "hk-future-talents-scholarship",
+              "surface": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies",
+              "start_ms": 95956,
+              "end_ms": 99837,
+              "prompt_latency_ms": 300,
+              "en": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies",
+              "zh_mandarin": "香港未来人才深造奖学金计划",
+              "zh_cantonese": "香港未來人才深造獎學金計劃",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「Hong Kong Future Talents Scholarship Scheme for Advanced Studies」（缩写 FTSS）",
+                "evidence": [
+                  {
+                    "sentenceId": "h10",
+                    "relation": "self",
+                    "surface": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "h11",
+          "speaker_id": "spk-01",
+          "speaker": "李家超（John Lee）",
+          "speaker_role": "香港特别行政区行政长官",
+          "start_ms": 107600,
+          "end_ms": 112500,
+          "text": "with science, technology and digital transformation very much included.",
+          "zh_reference": "其中尤其包括科学、科技和数字化转型。",
+          "difficulty": 3,
+          "terms": [
+            {
+              "term_id": "digital-transformation",
+              "surface": "digital transformation",
+              "start_ms": 109778,
+              "end_ms": 110867,
+              "prompt_latency_ms": 300,
+              "en": "digital transformation",
+              "zh_mandarin": "数字化转型",
+              "zh_cantonese": "數碼轉型",
+              "domain": "香港场景",
+              "context": {
+                "kind": "full-form",
+                "label": "完整形式",
+                "confidence": "high",
+                "detail": "本句出现完整英文术语「digital transformation」",
+                "evidence": [
+                  {
+                    "sentenceId": "h11",
+                    "relation": "self",
+                    "surface": "digital transformation"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TermPilot · 同传术语副驾</title>
+  <meta name="description" content="TermPilot 是一个面向同声传译员的网页原型：英语语音实时转写、关键术语识别、普通话与粤语（香港）译名提示，附 TED 与香港政府真实演讲节选、84 条双语术语库与句级对齐语料。">
+  <meta name="theme-color" content="#091417">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/app.css">
+  <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <button class="brand" type="button" data-route="live" aria-label="TermPilot 同传术语副驾，回到实时同传">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" fill="none">
+          <rect x="1.5" y="1.5" width="33" height="33" rx="10" stroke="currentColor" stroke-width="1.5" opacity=".55"/>
+          <path d="M8 18.5c2.2-5.2 4.4-5.2 6.6 0s4.4 5.2 6.6 0 4.4-5.2 6.8 0" stroke="var(--amber)" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M11 24.5h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+        </svg>
+      </span>
+      <span class="brand-name">
+        <strong>TermPilot</strong>
+        <span>同传术语副驾</span>
+      </span>
+    </button>
+
+    <nav class="main-nav" aria-label="主导航">
+      <button class="nav-btn" type="button" data-route="live">实时同传</button>
+      <button class="nav-btn" type="button" data-route="glossary">术语库</button>
+      <button class="nav-btn" type="button" data-route="corpus">语料与标注</button>
+      <button class="nav-btn" type="button" data-route="research">研究评估</button>
+    </nav>
+
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button class="lang-btn" type="button" data-locale-btn="en" data-no-i18n aria-pressed="true">EN</button>
+      <button class="lang-btn" type="button" data-locale-btn="zh-Hant" data-no-i18n aria-pressed="false">繁體</button>
+    </div>
+
+    <div class="header-note" title="本原型仅用于演示，不用于商业发布或真实会议保密场景">
+      <i aria-hidden="true"></i>
+      <span>演示原型<span class="note-long"> · 非商业</span></span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="view-live" class="view" aria-label="实时同传"></section>
+    <section id="view-glossary" class="view" aria-label="术语库" hidden></section>
+    <section id="view-corpus" class="view" aria-label="语料与标注" hidden></section>
+    <section id="view-research" class="view" aria-label="研究评估" hidden></section>
+    <noscript>
+      <div class="page">
+        <div class="callout">TermPilot 需要启用 JavaScript 才能播放演示、匹配术语与展示交互内容。</div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p><span class="footer-brand">TermPilot · 同传术语副驾</span>　演示原型，非商业用途。TED 片段版权归 TED 及讲者所有；香港片段为香港特区政府公开英文演讲节选（© The Government of the Hong Kong Special Administrative Region），仅作节选演示并署名。术语译名待领域专家与粤语母语审校，部分香港制度词条为候选扩展。</p>
+    <p>AI × 教育 × 香港本地场景　·　英语 → 中文（普通话 / 粤语）</p>
+  </footer>
+
+  <div class="modal-backdrop" id="termModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="termModalTitle" tabindex="-1">
+      <button class="modal-close" type="button" id="termModalClose" aria-label="关闭词条详情">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="termModalContent"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="personalizeModal" hidden>
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="personalizeTitle" tabindex="-1">
+      <button class="modal-close" type="button" id="personalizeClose" aria-label="关闭个性化设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div id="personalizeContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="player" preload="auto"></audio>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Local-only files and secrets
+.DS_Store
+CLAUDE.md
+.claude/
+*.zip
+.env
+.env.*
+node_modules/
+*.log

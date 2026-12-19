@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "scenario": {
+    "id": "ted-ai-education",
+    "kind": "real-excerpt",
+    "region": null,
+    "title": "AI 能否拯救（而非摧毁）教育？",
+    "titleEn": "How AI could save (not destroy) education",
+    "speaker": "Sal Khan",
+    "sourceUrl": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education",
+    "license": "TED 演讲片段，仅作非商业演示。TED 演讲通常以 CC BY-NC-ND 4.0 发布；公开或商用前请复核 TED 官方条款。",
+    "notice": "真实公开演讲节选 · 仅演示用途（非商业）",
+    "duration": 130.5,
+    "language": "en"
+  },
+  "segments": [
+    {
+      "id": "t01",
+      "start": 1,
+      "end": 9.2,
+      "startMs": 1000,
+      "endMs": 9200,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "So anyone who's been paying attention for the last few months has been seeing headlines like this, especially in education.",
+      "zh": "所以，过去几个月里，只要你在关注新闻，就会看到这样的头条——教育领域尤其如此。",
+      "difficulty": 2,
+      "termTags": [
+        {
+          "termId": "education",
+          "en": "education",
+          "zhMandarin": "教育",
+          "zhCantonese": "教育",
+          "time": 8.79
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "start": 9.2,
+      "end": 16.5,
+      "startMs": 9200,
+      "endMs": 16500,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "The thesis has been: students are going to be using ChatGPT and other forms of AI to cheat, do their assignments.",
+      "zh": "主流论调一直是：学生会用 ChatGPT 和其他形式的人工智能来作弊、代写作业。",
+      "difficulty": 2,
+      "termTags": [
+        {
+          "termId": "chatgpt",
+          "en": "ChatGPT",
+          "zhMandarin": "ChatGPT（对话式人工智能助手）",
+          "zhCantonese": "ChatGPT（對話式人工智能助手）",
+          "time": 12.68
+        },
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 14.41
+        },
+        {
+          "termId": "cheating",
+          "en": "cheating",
+          "zhMandarin": "作弊",
+          "zhCantonese": "出貓（粵語口語）；作弊（書面語）",
+          "time": 15.11
+        },
+        {
+          "termId": "assignment",
+          "en": "assignment",
+          "zhMandarin": "作业",
+          "zhCantonese": "功課",
+          "time": 16.15
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "start": 16.5,
+      "end": 17.9,
+      "startMs": 16500,
+      "endMs": 17900,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "They're not going to learn.",
+      "zh": "他们什么都学不到。",
+      "difficulty": 1,
+      "termTags": []
+    },
+    {
+      "id": "t04",
+      "start": 17.9,
+      "end": 21.9,
+      "startMs": 17900,
+      "endMs": 21900,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "And it's going to completely undermine education as we know it.",
+      "zh": "而这会彻底动摇我们所熟知的教育。",
+      "difficulty": 2,
+      "termTags": [
+        {
+          "termId": "education",
+          "en": "education",
+          "zhMandarin": "教育",
+          "zhCantonese": "教育",
+          "time": 20.08
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "start": 21.9,
+      "end": 30.2,
+      "startMs": 21900,
+      "endMs": 30200,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "Now, what I'm going to argue today is not only are there ways to mitigate all of that, if we put the right guardrails, we do the right things, we can mitigate it.",
+      "zh": "今天我想论证的是：这一切并非无法缓解——只要设置好正确的安全护栏，采取正确的做法，我们就能减轻这些影响。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "guardrail",
+          "en": "guardrail",
+          "zhMandarin": "安全护栏；防护机制",
+          "zhCantonese": "安全護欄；防護機制",
+          "time": 27.68
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "start": 30.2,
+      "end": 39.3,
+      "startMs": 30200,
+      "endMs": 39300,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "But I think we're at the cusp of using AI for probably the biggest positive transformation that education has ever seen.",
+      "zh": "但我认为，我们正处在一个拐点上：人工智能很可能将带来教育有史以来最大的一次积极变革。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 34.1
+        },
+        {
+          "termId": "education",
+          "en": "education",
+          "zhMandarin": "教育",
+          "zhCantonese": "教育",
+          "time": 37.57
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "start": 39.3,
+      "end": 47.7,
+      "startMs": 39300,
+      "endMs": 47700,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "And the way we're going to do that is by giving every student on the planet an artificially intelligent but amazing personal tutor.",
+      "zh": "而实现这一目标的方式，就是让地球上每一个学生都拥有一位由人工智能驱动、却极其出色的个人导师。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 45.51
+        },
+        {
+          "termId": "personal-tutor",
+          "en": "personal tutor",
+          "zhMandarin": "个人导师；私人家教",
+          "zhCantonese": "私人補習老師；個人導師",
+          "time": 46.97
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "start": 47.7,
+      "end": 54.3,
+      "startMs": 47700,
+      "endMs": 54300,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "And we're going to give every teacher on the planet an amazing, artificially intelligent teaching assistant.",
+      "zh": "我们还要让地球上每一位教师都拥有一位出色的人工智能教学助理。",
+      "difficulty": 3,
+      "termTags": [
+        {
+          "termId": "artificial-intelligence",
+          "en": "artificial intelligence",
+          "zhMandarin": "人工智能",
+          "zhCantonese": "人工智能",
+          "time": 52.65
+        },
+        {
+          "termId": "teaching-assistant",
+          "en": "teaching assistant",
+          "zhMandarin": "教学助理；助教",
+          "zhCantonese": "教學助理；助教",
+          "time": 53.47
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "start": 54.3,
+      "end": 60.6,
+      "startMs": 54300,
+      "endMs": 60600,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "And just to appreciate how big of a deal it would be to give everyone a personal tutor,",
+      "zh": "为了让大家理解，让每个人都拥有一位个人导师是多么了不起的一件事，",
+      "difficulty": 2,
+      "termTags": [
+        {
+          "termId": "personal-tutor",
+          "en": "personal tutor",
+          "zhMandarin": "个人导师；私人家教",
+          "zhCantonese": "私人補習老師；個人導師",
+          "time": 59.9
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "start": 60.6,
+      "end": 69.1,
+      "startMs": 60600,
+      "endMs": 69100,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "I show you this clip from Benjamin Bloom's 1984 2 sigma study, or he called it the '2 sigma problem.'",
+      "zh": "我给大家看一段本杰明·布鲁姆 1984 年“二西格玛研究”的片段——他称之为“二西格玛问题”。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "two-sigma-problem",
+          "en": "2 sigma problem",
+          "zhMandarin": "二西格玛问题",
+          "zhCantonese": "二西格瑪問題（兩個標準差問題）",
+          "time": 64.42
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "start": 69.1,
+      "end": 73.3,
+      "startMs": 69100,
+      "endMs": 73300,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "The 2 sigma comes from two standard deviation, sigma, the symbol for standard deviation.",
+      "zh": "所谓“二西格玛”，来自两个标准差；西格玛（sigma）就是标准差的符号。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "two-sigma-problem",
+          "en": "2 sigma problem",
+          "zhMandarin": "二西格玛问题",
+          "zhCantonese": "二西格瑪問題（兩個標準差問題）",
+          "time": 69.4
+        },
+        {
+          "termId": "standard-deviation",
+          "en": "standard deviation",
+          "zhMandarin": "标准差",
+          "zhCantonese": "標準差",
+          "time": 70.9
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "start": 73.3,
+      "end": 82.8,
+      "startMs": 73300,
+      "endMs": 82800,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "And he had good data that showed that look, a normal distribution, that's the one that you see in the traditional bell curve right in the middle, that's how the world kind of sorts itself out.",
+      "zh": "他掌握了很好的数据，数据表明：看，这就是正态分布，也就是传统钟形曲线正中间的那条曲线——世界大体上就是这样分层的。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "normal-distribution",
+          "en": "normal distribution",
+          "zhMandarin": "正态分布",
+          "zhCantonese": "正態分佈",
+          "time": 75.94
+        },
+        {
+          "termId": "bell-curve",
+          "en": "bell curve",
+          "zhMandarin": "钟形曲线",
+          "zhCantonese": "鐘形曲線",
+          "time": 78.84
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "start": 82.8,
+      "end": 90.9,
+      "startMs": 82800,
+      "endMs": 90900,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "That if you were to give personal 1-to-1 to tutoring for students, then you could actually get a distribution that looks like that, right.",
+      "zh": "而如果你对学生进行一对一的个别辅导，你实际上就能得到像右边那样的分布曲线，对吧。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "one-to-one-tutoring",
+          "en": "one-to-one tutoring",
+          "zhMandarin": "一对一辅导",
+          "zhCantonese": "一對一補習；個別指導",
+          "time": 85.16
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "start": 90.9,
+      "end": 96.2,
+      "startMs": 90900,
+      "endMs": 96200,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "It says tutorial 1-to-1 with the asterisks, like, that right distribution, a two standard-deviation improvement.",
+      "zh": "图上写着“一对一辅导”，后面带着星号；右边那条分布曲线，代表两个标准差的提升。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "one-to-one-tutoring",
+          "en": "one-to-one tutoring",
+          "zhMandarin": "一对一辅导",
+          "zhCantonese": "一對一補習；個別指導",
+          "time": 91.96
+        },
+        {
+          "termId": "standard-deviation",
+          "en": "standard deviation",
+          "zhMandarin": "标准差",
+          "zhCantonese": "標準差",
+          "time": 95.49
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "start": 96.2,
+      "end": 101.7,
+      "startMs": 96200,
+      "endMs": 101700,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "Just to put that in plain language, that could take your average student and turn them into an exceptional student.",
+      "zh": "用大白话说，这能把一个中等水平的学生变成一名出类拔萃的学生。",
+      "difficulty": 2,
+      "termTags": []
+    },
+    {
+      "id": "t16",
+      "start": 101.7,
+      "end": 107.3,
+      "startMs": 101700,
+      "endMs": 107300,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "It can take your below-average student and turn them into an above-average student.",
+      "zh": "它能把一名低于平均水平的学生，变成一名高于平均水平的学生。",
+      "difficulty": 2,
+      "termTags": []
+    },
+    {
+      "id": "t17",
+      "start": 107.3,
+      "end": 115.2,
+      "startMs": 107300,
+      "endMs": 115200,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "Now the reason why he framed it as a problem, was he said, well, this is all good, but how do you actually scale group instruction this way?",
+      "zh": "他之所以把它称为一个“问题”，是因为他说：这一切固然很好，但你怎样才能用这种方式大规模开展集体授课呢？",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "group-instruction",
+          "en": "group instruction",
+          "zhMandarin": "集体授课；班组教学",
+          "zhCantonese": "集體授課；班級教學",
+          "time": 114.07
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "start": 115.2,
+      "end": 118.9,
+      "startMs": 115200,
+      "endMs": 118900,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "How do you actually give it to everyone in an economic way?",
+      "zh": "你怎样才能以经济上可行的方式，把它提供给每一个人呢？",
+      "difficulty": 3,
+      "termTags": []
+    },
+    {
+      "id": "t19",
+      "start": 118.9,
+      "end": 122.6,
+      "startMs": 118900,
+      "endMs": 122600,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "What I'm about to show you is I think the first moves towards doing that.",
+      "zh": "我接下来要展示的，我认为就是朝这个方向迈出的第一步。",
+      "difficulty": 3,
+      "termTags": []
+    },
+    {
+      "id": "t20",
+      "start": 122.6,
+      "end": 130.4,
+      "startMs": 122600,
+      "endMs": 130400,
+      "speaker": "Sal Khan",
+      "speakerRole": "演讲者",
+      "en": "Obviously, we've been trying to approximate it in some way at Khan Academy for over a decade now, but I think we're at the cusp of accelerating it dramatically.",
+      "zh": "显然，十多年来，我们一直在可汗学院尝试以某种方式逼近这个目标；但我认为，我们正处在一个即将大幅加速的拐点上。",
+      "difficulty": 4,
+      "termTags": [
+        {
+          "termId": "khan-academy",
+          "en": "Khan Academy",
+          "zhMandarin": "可汗学院",
+          "zhCantonese": "可汗學院",
+          "time": 125.56
+        }
+      ]
+    }
+  ]
+}
