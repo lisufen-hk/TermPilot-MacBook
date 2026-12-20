@@ -5,7 +5,8 @@
 > 面试任务（interview task）提交信息。
 
 - **源码 / Source repository**: <https://github.com/lisufen-hk/TermPilot-MacBook>
-- **演示视频 / Demo video**: `<待填写：YouTube unlisted 或 Google Drive 链接>`
+- **源码压缩包 / Source archive**: `termpilot.zip`（随邮件附件提交；亦可从 Google Drive 文件夹下载）
+- **演示视频 / Demo video**: <https://drive.google.com/file/d/1N2xgxA6FOlJi4MiwLAX4KMr2zrX-PeYI/view?usp=sharing>
 - **姓名 / Name**: Sufen Li（李素芬）
 - **邮箱 / Email**: 26440652@life.hkbu.edu.hk
 - **电话 / Phone**: 130-1602-0506
