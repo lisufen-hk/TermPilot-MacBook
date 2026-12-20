@@ -1,20 +1,5 @@
 # TermPilot · 同传术语副驾
 
-## 交付清单 / Submission
-
-> 面试任务（interview task）提交信息。
-
-- **源码 / Source repository**: <https://github.com/lisufen-hk/TermPilot-MacBook>
-- **源码压缩包 / Source archive**: `termpilot.zip`（随邮件附件提交）
-- **演示视频 / Demo video**: <https://drive.google.com/file/d/1N2xgxA6FOlJi4MiwLAX4KMr2zrX-PeYI/view?usp=sharing>
-- **姓名 / Name**: Sufen Li（李素芬）
-- **邮箱 / Email**: 26440652@life.hkbu.edu.hk
-- **电话 / Phone**: 130-1602-0506
-- **日期 / Date**: 2026-12-20
-- **30-second summary (English)**:
-
-  > TermPilot is a zero-dependency web prototype for simultaneous interpreters. It listens to English or Mandarin speech in real time through the browser's Web Speech API, highlights specialized terms in a streaming transcript, and immediately shows Mandarin, Cantonese (Hong Kong) or English equivalents with context disambiguation and a 300 ms prompt-latency target. Optional LLM-based personalization adapts translations to business, academic or everyday style, a user-uploaded corpus and the speaker's pace. It also ships with two real recorded speech excerpts — a TED 2023 talk and a Hong Kong SAR Government speech — an 84-term bilingual glossary, reference translations, annotation specs, and a CAI evaluation script for real microphone sessions.
-
 面向同声传译员的网页原型：**英语语音（模拟实时或实时麦克风）→ 流式转写 → 高亮关键术语 → 立即给出普通话 / 粤语（香港）译名提示**。同时交付双语术语库（84 条）、两段真实公开演讲节选（TED + 香港特区政府英文演讲）、句级对齐语料、中文参考译文、标注规范、版权与伦理清单，以及面向「三语语音库」团队的研究评估与实验设计。
 
 界面提供 **English / 繁體中文** 两个语言版本（页面右上角一键切换、记住选择，默认 English）：四个页面、弹窗、按钮、提示、无障碍标签全部随语言切换；术语的普通话 / 粤语（香港）译名与中文参考译文作为数据保持原样。
